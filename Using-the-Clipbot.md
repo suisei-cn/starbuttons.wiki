@@ -19,9 +19,9 @@ The bot should contact you in minutes with the finished audio clip.
 
 Optionally, to ask the bot to make a PR, contain " pr " (with at least one space before and after) and the information block (as the format in [sound.json](https://github.com/suisei-cn/starbuttons/blob/master/public/sounds.json)!) in your comment. An example is:
 
-``` markdown
-/clip youtube U84Pn69RIy0 321.75 349.56 please pr this
-​```
+<pre><code>/clip youtube U84Pn69RIy0 321.75 349.56 please pr this
+
+```
 {
     "name": "Today Sui-chan is still kawaii! (Lovely and quietly)",
     "name_l10n": {
@@ -29,8 +29,18 @@ Optionally, to ask the bot to make a PR, contain " pr " (with at least one space
       "ja": "すいちゃんは、今日もかわいい〜！（愛らしい、ひそやかに）"
     }
 }
-​```
+​```</code></pre>
+
+Also, you can use [YAML](https://yaml.org/):
+
+<pre><code>/clip youtube U84Pn69RIy0 321.75 349.56 please pr this
+​
 ```
+name: Today Sui-chan is still kawaii! (Lovely and quietly)
+name_l10n:
+  zh: 彗酱今天也很卡哇伊～！（奶声奶气）
+  ja: すいちゃんは、今日もかわいい〜！（愛らしい、ひそやかに）
+​```</code></pre>
 
 (Thanks @Hoshimachiyuri by providing this example!)
 
