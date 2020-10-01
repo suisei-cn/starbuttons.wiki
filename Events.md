@@ -1,5 +1,7 @@
 # Current Events
 
+# Past Events
+
 ## Gacha mode!
 
 * Added at: [`e835083`](https://github.com/suisei-cn/starbuttons/commit/e8350833e42f0ef178c47c460901d025fadcebc8)
@@ -8,7 +10,3 @@
 * Preview:
 
 ![](https://i.imgur.com/svMPWbC.png)
-
----
-
-# Past Events
